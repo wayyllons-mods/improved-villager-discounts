@@ -1,0 +1,17 @@
+license = "MIT"
+
+[[mods]]
+modId = "shared_discounts"
+version = "${version}"
+displayName = "Shared Discounts"
+description = "Villager discounts are pooled between all players, and cures stack."
+
+[[mixins]]
+config = "shared_discounts.mixins.json"
+
+[[dependencies.shared_discounts]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"

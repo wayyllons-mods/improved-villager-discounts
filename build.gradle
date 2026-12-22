@@ -1,0 +1,26 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+}
+
+// One jar serves both loaders: it holds fabric.mod.json and neoforge.mods.toml, and the code uses neither loader's API.
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching(["fabric.mod.json", "META-INF/neoforge.mods.toml"]) {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.release = 25
+}
+
+jar {
+	from "LICENSE"
+}

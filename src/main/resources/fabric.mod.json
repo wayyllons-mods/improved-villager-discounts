@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "shared_discounts",
+	"version": "${version}",
+	"name": "Shared Discounts",
+	"description": "Villager discounts are pooled between all players, and cures stack.",
+	"license": "MIT",
+	"environment": "*",
+	"mixins": [
+		"shared_discounts.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": ">=26.3",
+		"java": ">=25"
+	}
+}
