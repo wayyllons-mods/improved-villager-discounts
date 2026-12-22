@@ -1,15 +1,15 @@
 license = "MIT"
 
 [[mods]]
-modId = "shared_discounts"
+modId = "improved_villager_discounts"
 version = "${version}"
-displayName = "Shared Discounts"
-description = "Villager discounts are pooled between all players, and cures stack."
+displayName = "Improved Villager Discounts"
+description = "Curing a zombie villager gives every player a percentage discount, and cures stack."
 
 [[mixins]]
-config = "shared_discounts.mixins.json"
+config = "improved_villager_discounts.mixins.json"
 
-[[dependencies.shared_discounts]]
+[[dependencies.improved_villager_discounts]]
 modId = "minecraft"
 type = "required"
 versionRange = "[26.3,)"

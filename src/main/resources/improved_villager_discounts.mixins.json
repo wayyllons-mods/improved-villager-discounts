@@ -1,7 +1,7 @@
 {
 	"required": true,
 	"minVersion": "0.8.7",
-	"package": "io.github.shareddiscounts.mixin",
+	"package": "io.github.wayyllonsmods.improvedvillagerdiscounts.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
 		"MinecraftServerMixin",
